@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+cv-env/
+cv-env-310
+.env
+.venv
+env/
+venv/
+ENV/
+
